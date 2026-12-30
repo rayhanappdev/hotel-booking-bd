@@ -1,0 +1,1 @@
+{"name":"hotel-booking-bd-backend","version":"1.0.0","description":"ThakunBD backend — zero-dependency Node.js REST API","type":"commonjs","main":"server.js","scripts":{"start":"node server.js","test":"node --test tests/*.test.js"},"engines":{"node":">=18"},"author":"Md Rabbi Rayhan","license":"MIT"}
