@@ -1,0 +1,1 @@
+{"name":"hotel-booking-bd-frontend","version":"1.0.0","description":"ThakunBD frontend — vanilla JS SPA served by the backend","type":"module","scripts":{"start":"node ../backend/server.js"},"author":"Md Rabbi Rayhan","license":"MIT"}
